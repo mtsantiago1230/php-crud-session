@@ -1,0 +1,25 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+
+# Sesiones o temporales (si llegara a generarlos dentro del proyecto)
+tmp/
+temp/
+sessions/
+
+# Configuración local de editores
+.vscode/
+.idea/
+
+# Archivos de XAMPP que nunca deben subirse (si alguien copia por error)
+xampp/
+php/
+mysql/
+
+# Archivos de copia/backup
+*.bak
+*.old
+*.swp
