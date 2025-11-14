@@ -33,16 +33,23 @@ https://www.apachefriends.org/
 
 Recomendado: Versión **PHP 8.2**.
 
-### 2. Copia el proyecto dentro de `htdocs`
+### 2. Clonar el repositorio
+
+```bash
+git clone https://gitlab.com/mtsantiago1230/php-crud-session.git
+cd php-crud-session
+```
+
+### 3. Copia el proyecto dentro de `xampp\htdocs`
 
 Coloca la carpeta del proyecto aquí: `htdocs`
 
-### 3. Inicia Apache desde XAMPP Control Panel
+### 4. Inicia Apache desde XAMPP Control Panel
 
 1. Abre XAMPP Control Panel
 2. Haz clic en **Start** en el módulo **Apache**
 
-### 4. Abre el proyecto en el navegador
+### 5. Abre el proyecto en el navegador
 
 http://localhost/php-crud-session/
 
